@@ -21,39 +21,39 @@
     ],
     "metrics": {
       "Logistic Regression": {
-        "Accuracy": 48.49,
-        "Precision": 50.68,
-        "Recall": 68.2,
-        "F1_Score": 58.15,
-        "ROC_AUC": 0.495
+        "Accuracy": 48.55,
+        "Precision": 50.77,
+        "Recall": 68.28,
+        "F1_Score": 58.24,
+        "ROC_AUC": 0.4953
       },
       "Random Forest Classifier": {
-        "Accuracy": 51.27,
-        "Precision": 52.54,
-        "Recall": 73.96,
-        "F1_Score": 61.44,
-        "ROC_AUC": 0.5181
+        "Accuracy": 51.33,
+        "Precision": 52.61,
+        "Recall": 74.02,
+        "F1_Score": 61.51,
+        "ROC_AUC": 0.518
       },
       "Gradient Boosting Classifier": {
-        "Accuracy": 50.67,
-        "Precision": 52.2,
-        "Recall": 70.97,
-        "F1_Score": 60.16,
-        "ROC_AUC": 0.5126
+        "Accuracy": 50.72,
+        "Precision": 52.28,
+        "Recall": 71.03,
+        "F1_Score": 60.23,
+        "ROC_AUC": 0.5122
       },
       "XGBoost Classifier": {
-        "Accuracy": 51.03,
+        "Accuracy": 50.97,
         "Precision": 52.58,
-        "Recall": 68.2,
-        "F1_Score": 59.38,
-        "ROC_AUC": 0.5098
+        "Recall": 68.05,
+        "F1_Score": 59.32,
+        "ROC_AUC": 0.5094
       },
       "LightGBM Classifier": {
-        "Accuracy": 51.51,
+        "Accuracy": 51.45,
         "Precision": 52.86,
-        "Recall": 70.28,
-        "F1_Score": 60.34,
-        "ROC_AUC": 0.5125
+        "Recall": 70.11,
+        "F1_Score": 60.28,
+        "ROC_AUC": 0.5119
       }
     },
     "feature_importances": {
@@ -82,7 +82,7 @@
         ],
         [
           138,
-          296
+          297
         ]
       ],
       "Random Forest Classifier": [
@@ -92,7 +92,7 @@
         ],
         [
           113,
-          321
+          322
         ]
       ],
       "Gradient Boosting Classifier": [
@@ -102,7 +102,7 @@
         ],
         [
           126,
-          308
+          309
         ]
       ],
       "XGBoost Classifier": [
@@ -111,7 +111,7 @@
           267
         ],
         [
-          138,
+          139,
           296
         ]
       ],
@@ -121,7 +121,7 @@
           272
         ],
         [
-          129,
+          130,
           305
         ]
       ]
@@ -953,7 +953,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "actual_targets": [
       0,
@@ -1782,6 +1783,7 @@
       0,
       0,
       0,
+      1,
       1
     ],
     "best_predictions": [
@@ -2598,6 +2600,7 @@
       0,
       0,
       0,
+      1,
       1,
       1,
       1,
@@ -3440,46 +3443,47 @@
       0.5836290277180499,
       0.5596647277693007,
       0.5082672942182075,
-      0.5344333775964707
+      0.5344333775964707,
+      0.5197496073305351
     ]
   },
   "opening_gap": {
     "best_model": "Random Forest Classifier",
     "metrics": {
       "Logistic Regression": {
-        "Accuracy": 58.89,
-        "Precision": 59.1,
+        "Accuracy": 58.94,
+        "Precision": 59.15,
         "Recall": 99.39,
-        "F1_Score": 74.12,
-        "ROC_AUC": 0.5453
+        "F1_Score": 74.16,
+        "ROC_AUC": 0.5462
       },
       "Random Forest Classifier": {
-        "Accuracy": 59.25,
-        "Precision": 59.25,
+        "Accuracy": 59.3,
+        "Precision": 59.3,
         "Recall": 100.0,
-        "F1_Score": 74.41,
+        "F1_Score": 74.45,
         "ROC_AUC": 0.5177
       },
       "Gradient Boosting Classifier": {
-        "Accuracy": 59.25,
-        "Precision": 59.3,
+        "Accuracy": 59.3,
+        "Precision": 59.34,
         "Recall": 99.59,
-        "F1_Score": 74.33,
+        "F1_Score": 74.37,
         "ROC_AUC": 0.5057
       },
       "XGBoost Classifier": {
-        "Accuracy": 59.25,
-        "Precision": 59.25,
+        "Accuracy": 59.3,
+        "Precision": 59.3,
         "Recall": 100.0,
-        "F1_Score": 74.41,
-        "ROC_AUC": 0.5141
+        "F1_Score": 74.45,
+        "ROC_AUC": 0.5142
       },
       "LightGBM Classifier": {
-        "Accuracy": 59.25,
-        "Precision": 59.27,
+        "Accuracy": 59.3,
+        "Precision": 59.32,
         "Recall": 99.8,
-        "F1_Score": 74.37,
-        "ROC_AUC": 0.5036
+        "F1_Score": 74.41,
+        "ROC_AUC": 0.504
       }
     },
     "confusion_matrices": {
@@ -3490,7 +3494,7 @@
         ],
         [
           3,
-          487
+          488
         ]
       ],
       "Random Forest Classifier": [
@@ -3500,7 +3504,7 @@
         ],
         [
           0,
-          490
+          491
         ]
       ],
       "Gradient Boosting Classifier": [
@@ -3510,7 +3514,7 @@
         ],
         [
           2,
-          488
+          489
         ]
       ],
       "XGBoost Classifier": [
@@ -3520,7 +3524,7 @@
         ],
         [
           0,
-          490
+          491
         ]
       ],
       "LightGBM Classifier": [
@@ -3530,7 +3534,7 @@
         ],
         [
           1,
-          489
+          490
         ]
       ]
     },
@@ -4361,9 +4365,11 @@
       0,
       0,
       1,
+      1,
       1
     ],
     "best_predictions": [
+      1,
       1,
       1,
       1,
@@ -6019,7 +6025,8 @@
       0.7079330692122667,
       0.6323965522168628,
       0.6420009231532231,
-      0.6877406991472123
+      0.6877406991472123,
+      0.6773359531291873
     ]
   }
 }
